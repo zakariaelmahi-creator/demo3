@@ -39,7 +39,7 @@ export default function Dashboard() {
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <div>
           <h1 style={{ fontSize: '1.8rem', fontWeight: 700 }}>Overview Dashboard</h1>
-          <p style={{ color: 'var(--text-secondary)' }}>Welcome back! Here's what's happening today.</p>
+          <p style={{ color: 'var(--text-secondary)' }}>Welcome back! Here&apos;s what&apos;s happening today.</p>
         </div>
         <div style={{ display: 'flex', gap: '1rem' }}>
           <select className="input-base" style={{ width: '150px' }}>

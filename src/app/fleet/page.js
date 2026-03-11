@@ -129,6 +129,7 @@ export default function FleetPage() {
               </div>
 
               <div style={{ height: '220px', width: '100%', padding: '1rem', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={car.img} alt={`${car.brand} ${car.model}`} style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
               </div>
 
